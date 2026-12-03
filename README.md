@@ -21,7 +21,7 @@ Resources for the [R8](https://bitfieldconsulting.com/r8-cpu) retro CPU architec
 
 Books and other published resources on R8:
 
-* _Welcome to the Machine_ (coming soon) — a complete guide to building an R8 emulator, with example code in both Go and Rust
+* [_Welcome to the Machine_](https://bitfieldconsulting.com/books/welcome-machine) — a complete guide to building an R8 emulator, with example code in both Go and Rust
 
 ## Emulators
 
