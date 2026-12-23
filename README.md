@@ -17,6 +17,10 @@ Resources for the [R8](https://bitfieldconsulting.com/r8-cpu) retro CPU architec
 * [rust-machine](https://github.com/bitfield/rust-machine) — Rust solutions to the tutorial exercises
 * [ts-r8-solutions](https://github.com/alvarezgarcia/ts-r8-solutions) — TypeScript solutions to the tutorial exercises
 
+## Videos
+
+* [Code Safari: RX82 ROM](https://bitfieldconsulting.com/posts/rx82-rom)
+
 ## Books
 
 Books and other published resources on R8:
